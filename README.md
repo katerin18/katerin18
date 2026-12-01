@@ -3,6 +3,7 @@
 
 <h4 align="justified">Android Software Engineer with 3+ years of commercial experience across teams of different sizes. I build applications from scratch, design application architecture, and automate development workflows using AI agents.
 
+  
   Experienced in leading Android development teams and coordinating cross-functional collaboration. Currently pursuing a Master's degree in Computer Science, with research interests in brain-computer interfaces and EEG-based control systems.</h4>
 
 - 👯 I’m looking to collaborate on **Open-source Android projects**
